@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://clyldtk44ap0"]
+
+[ext_resource type="Script" uid="uid://0dhmd8no33rw" path="res://main_menu.gd" id="1_fe2o3"]
+[ext_resource type="Texture2D" uid="uid://7nmccjefo73w" path="res://sprites/ui/Маяк в сумеречном море.png" id="1_sl1te"]
+
+[node name="MainMenu" type="Control" unique_id=1850622344]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fe2o3")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=197592202]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_sl1te")
+expand_mode = 1
+stretch_mode = 6
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=465605231]
+layout_mode = 0
+offset_left = 45.0
+offset_top = 175.0
+offset_right = 507.0
+offset_bottom = 358.0
+theme_override_constants/separation = 25
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=815823478]
+layout_mode = 2
+theme_override_font_sizes/font_size = 44
+text = "Последний маршрут"
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1226972177]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Играть"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=319740556]
+layout_mode = 2
+theme_override_font_sizes/font_size = 35
+text = "Выход"

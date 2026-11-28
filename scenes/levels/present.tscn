@@ -1,0 +1,282 @@
+[gd_scene format=3 uid="uid://ccq6lpwro8n22"]
+
+[ext_resource type="Script" uid="uid://dy754aj33ya1u" path="res://time_switch.gd" id="1_a2t6k"]
+[ext_resource type="Texture2D" uid="uid://cat2fsctsbgfr" path="res://tiled/medieval_tiled_ready/objects/Разрушенная телега среди руин.png" id="2_54moc"]
+[ext_resource type="Texture2D" uid="uid://458fpwr0xwg6" path="res://tiled/medieval_tiled_ready/objects/Сломанный рычаг с красной рукояткой.png" id="3_qoopx"]
+[ext_resource type="Texture2D" uid="uid://bap4j6w110ij5" path="res://tiled/medieval_tiled_ready/objects/tree_big.png" id="4_leo0x"]
+[ext_resource type="Texture2D" uid="uid://bblwrn8vuwlhw" path="res://tiled/medieval_tiled_ready/objects/bench.png" id="5_gadyu"]
+[ext_resource type="Texture2D" uid="uid://dkb6pxaqb721p" path="res://tiled/medieval_tiled_ready/objects/Седой старец в коричневом плаще.png" id="6_jylqy"]
+[ext_resource type="Script" uid="uid://ctyc1lqnugnnh" path="res://scripts/quests/chest/grandpa.gd" id="7_15uwk"]
+[ext_resource type="Texture2D" uid="uid://barctpbrjqq27" path="res://tiled/medieval_tiled_ready/objects/stall_pink.png" id="8_qpsvp"]
+[ext_resource type="Texture2D" uid="uid://b77dddy4fyq3j" path="res://tiled/medieval_tiled_ready/objects/Разрушенная лавка старого торговца.png" id="9_g4mhe"]
+[ext_resource type="Texture2D" uid="uid://bwgjxrycgy1t3" path="res://tiled/medieval_tiled_ready/objects/Средневековая лавка старого торговца.png" id="10_1c7jg"]
+[ext_resource type="Script" uid="uid://bj3luu4ahvyjq" path="res://scripts/quests/merchant_crystall.gd" id="11_54moc"]
+[ext_resource type="Texture2D" uid="uid://dpi22mf1ntofr" path="res://sprites/Средневековая лавка с бородатым торговцем.png" id="11_xxrpe"]
+[ext_resource type="PackedScene" uid="uid://dp3n4dn7um5qw" path="res://scenes/player/player.tscn" id="12_ad5sr"]
+[ext_resource type="Texture2D" uid="uid://30tc3hcfxj4f" path="res://sprites/map-present-background.png" id="13_bs8fg"]
+[ext_resource type="PackedScene" uid="uid://c3jirllemyaci" path="res://scenes/present_collisions.tscn" id="14_dvp1m"]
+[ext_resource type="Script" uid="uid://bc018fct01n17" path="res://scripts/quests/fountain/door.gd" id="15_jeemn"]
+[ext_resource type="Script" uid="uid://d1rq2043upn52" path="res://scripts/quests/chest/chest.gd" id="16_3wyk5"]
+[ext_resource type="Texture2D" uid="uid://doe4upuiw21ce" path="res://tiled/medieval_tiled_ready/objects/chest.png" id="17_2r05j"]
+[ext_resource type="Texture2D" uid="uid://crl766s0y1rf4" path="res://tiled/medieval_tiled_ready/objects/Поднятая решётка в каменной арке.png" id="17_leo0x"]
+[ext_resource type="Texture2D" uid="uid://cq2qna3kiw5py" path="res://tiled/medieval_tiled_ready/objects/lantern_large.png" id="18_gadyu"]
+[ext_resource type="Texture2D" uid="uid://cf5fn6raxfu8p" path="res://tiled/medieval_tiled_ready/objects/Сияющий фиолетовый кристалл в пиксель-арте.png" id="18_jylqy"]
+[ext_resource type="Script" uid="uid://da1s3uwt52gy6" path="res://lighthouse.gd" id="22_15uwk"]
+[ext_resource type="Texture2D" uid="uid://bmx5vropxcob5" path="res://tiled/medieval_tiled_ready/objects/Пиксельный маяк с четырьмя ромбовидными нишами.png" id="22_jylqy"]
+[ext_resource type="PackedScene" uid="uid://nq8empvtslpu" path="res://scenes/levels/level_02.tscn" id="23_qpsvp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y6ge4"]
+size = Vector2(180, 84)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_srps5"]
+size = Vector2(137, 52)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_22lv5"]
+size = Vector2(113, 43)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_clmjp"]
+size = Vector2(35, 657)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_53qps"]
+size = Vector2(1024, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hcxj"]
+size = Vector2(180, 45)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7ngq1"]
+size = Vector2(173, 153)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mjvox"]
+size = Vector2(95, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t60t0"]
+size = Vector2(49, 37)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hoo4u"]
+size = Vector2(145.5, 63)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xsfs5"]
+size = Vector2(167, 120)
+
+[node name="Main" type="Node2D" unique_id=1208322728]
+y_sort_enabled = true
+script = ExtResource("1_a2t6k")
+target_scene = "uid://dtnx074rg78s8"
+
+[node name="Telega" type="Node2D" parent="." unique_id=1042039493]
+position = Vector2(600, 630)
+
+[node name="Sprite2D" type="Sprite2D" parent="Telega" unique_id=103485518]
+position = Vector2(71, -44)
+scale = Vector2(0.1217448, 0.14025353)
+texture = ExtResource("2_54moc")
+
+[node name="Richag" type="Node2D" parent="." unique_id=280382603]
+position = Vector2(546, 336)
+
+[node name="Sprite2D" type="Sprite2D" parent="Richag" unique_id=1387310692]
+position = Vector2(3, -29)
+scale = Vector2(0.07583235, 0.09240199)
+texture = ExtResource("3_qoopx")
+
+[node name="Tree" type="Node2D" parent="." unique_id=1010391557]
+position = Vector2(747, 310)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tree" unique_id=1947853545]
+position = Vector2(-8, -117)
+scale = Vector2(0.9806064, 1.021777)
+texture = ExtResource("4_leo0x")
+
+[node name="lavocka" type="Node2D" parent="." unique_id=1982526651]
+position = Vector2(1, 347)
+
+[node name="Sprite2D" type="Sprite2D" parent="lavocka" unique_id=673879627]
+z_index = 10
+position = Vector2(107.5, 144)
+scale = Vector2(0.7077922, 0.7407409)
+texture = ExtResource("5_gadyu")
+
+[node name="Sprite2D2" type="Sprite2D" parent="lavocka" unique_id=1069932398]
+z_index = 10
+position = Vector2(103.99999, 135.5)
+scale = Vector2(0.11164273, 0.10446571)
+texture = ExtResource("6_jylqy")
+
+[node name="InteractArea" type="Area2D" parent="lavocka" unique_id=501735672]
+script = ExtResource("7_15uwk")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="lavocka/InteractArea" unique_id=1173415216]
+position = Vector2(111, 127)
+shape = SubResource("RectangleShape2D_y6ge4")
+
+[node name="QuestDialog" type="ConfirmationDialog" parent="lavocka/InteractArea" unique_id=714412578]
+
+[node name="Tent4" type="Node2D" parent="." unique_id=366318640]
+position = Vector2(1, 215)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent4" unique_id=956073035]
+position = Vector2(69.127, -57)
+scale = Vector2(0.6079355, 0.59016526)
+texture = ExtResource("8_qpsvp")
+
+[node name="Tent3" type="Node2D" parent="." unique_id=18518970]
+position = Vector2(1, 347)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent3" unique_id=2047745232]
+position = Vector2(222.5, -44.5)
+scale = Vector2(0.12041467, 0.10765552)
+texture = ExtResource("9_g4mhe")
+
+[node name="Tent2" type="Node2D" parent="." unique_id=1797223724]
+position = Vector2(1, 347)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent2" unique_id=1946458450]
+position = Vector2(65.50001, -46.5)
+scale = Vector2(0.12041467, 0.10765552)
+texture = ExtResource("10_1c7jg")
+
+[node name="Area2D" type="Area2D" parent="Tent2" unique_id=49116770]
+script = ExtResource("11_54moc")
+merchant_id = "gift_crystal"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tent2/Area2D" unique_id=858594999]
+position = Vector2(58.5, 16)
+shape = SubResource("RectangleShape2D_srps5")
+
+[node name="Tent1" type="Node2D" parent="." unique_id=1887807373]
+position = Vector2(1, 214)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent1" unique_id=271742088]
+position = Vector2(205.5, -51.5)
+scale = Vector2(0.12041467, 0.10765552)
+texture = ExtResource("11_xxrpe")
+
+[node name="Area2D" type="Area2D" parent="Tent1" unique_id=155187276]
+script = ExtResource("11_54moc")
+merchant_id = "paid_crystal"
+price = 5
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tent1/Area2D" unique_id=457681066]
+position = Vector2(210.5, 11.5)
+shape = SubResource("RectangleShape2D_22lv5")
+
+[node name="CoinDropZone" type="Control" parent="Tent1/Area2D" unique_id=405728279]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 141.0
+offset_top = -111.0
+offset_right = 269.0
+offset_bottom = -14.0
+
+[node name="Player" parent="." unique_id=1560257212 instance=ExtResource("12_ad5sr")]
+position = Vector2(500, 618)
+
+[node name="MapPresentBackground" type="Sprite2D" parent="." unique_id=464923454]
+z_index = -1
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("13_bs8fg")
+centered = false
+
+[node name="PresentCollisions" parent="." unique_id=2024823352 instance=ExtResource("14_dvp1m")]
+z_index = 11
+position = Vector2(-1, 0)
+
+[node name="WorldBounds" type="StaticBody2D" parent="." unique_id=647831556]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="WorldBounds" unique_id=116014202]
+position = Vector2(-17, 320)
+shape = SubResource("RectangleShape2D_clmjp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds" unique_id=1086662973]
+position = Vector2(979, 328)
+shape = SubResource("RectangleShape2D_clmjp")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="WorldBounds" unique_id=1321179038]
+position = Vector2(489, 650)
+shape = SubResource("RectangleShape2D_53qps")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="WorldBounds" unique_id=377236092]
+position = Vector2(479, -7)
+shape = SubResource("RectangleShape2D_53qps")
+
+[node name="Door" type="Area2D" parent="." unique_id=97538208]
+script = ExtResource("15_jeemn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Door" unique_id=1242838257]
+position = Vector2(414, 137.5)
+shape = SubResource("RectangleShape2D_7hcxj")
+
+[node name="KeyDropZone" type="Control" parent="Door" unique_id=1970402185]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 304.0
+offset_right = 510.0
+offset_bottom = 140.0
+
+[node name="GateOpen" type="Sprite2D" parent="Door" unique_id=384073914]
+position = Vector2(406.50003, -22.999989)
+scale = Vector2(0.20053475, 0.22539231)
+texture = ExtResource("17_leo0x")
+
+[node name="CrystalPickup" type="Area2D" parent="Door" unique_id=26137319]
+
+[node name="Sprite2D" type="Sprite2D" parent="Door/CrystalPickup" unique_id=952953768]
+position = Vector2(412.125, 70.25)
+scale = Vector2(0.04983319, 0.046112806)
+texture = ExtResource("18_jylqy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Door/CrystalPickup" unique_id=1649080525]
+position = Vector2(413.5, 71.5)
+shape = SubResource("RectangleShape2D_7ngq1")
+
+[node name="LanternRight" type="Sprite2D" parent="." unique_id=1792851364]
+position = Vector2(519, 96)
+scale = Vector2(0.98850536, 0.9928058)
+texture = ExtResource("18_gadyu")
+flip_h = true
+
+[node name="LanternLeft" type="Sprite2D" parent="." unique_id=436519099]
+position = Vector2(298, 96)
+scale = Vector2(0.98850596, 0.9784172)
+texture = ExtResource("18_gadyu")
+
+[node name="Chest" type="CharacterBody2D" parent="." unique_id=356243762]
+position = Vector2(262, 482)
+script = ExtResource("16_3wyk5")
+
+[node name="Sprite2D" type="Sprite2D" parent="Chest" unique_id=1503690099]
+position = Vector2(-14.75, 17)
+scale = Vector2(0.63580245, 0.5405405)
+texture = ExtResource("17_2r05j")
+
+[node name="InteractArea" type="Area2D" parent="Chest" unique_id=595842664]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chest/InteractArea" unique_id=1975155608]
+position = Vector2(-16, 17)
+shape = SubResource("RectangleShape2D_mjvox")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Chest" unique_id=1400646412]
+position = Vector2(-16.5, 17.5)
+shape = SubResource("RectangleShape2D_t60t0")
+
+[node name="ChestTarget" type="Area2D" parent="." unique_id=45442089]
+
+[node name="InteractArea" type="CollisionShape2D" parent="ChestTarget" unique_id=91479935]
+position = Vector2(745.25, 342.5)
+shape = SubResource("RectangleShape2D_hoo4u")
+
+[node name="LightHouse" type="Area2D" parent="." unique_id=544497339]
+position = Vector2(904, 500)
+script = ExtResource("22_15uwk")
+next_level = ExtResource("23_qpsvp")
+
+[node name="Sprite2D" type="Sprite2D" parent="LightHouse" unique_id=1127652000]
+position = Vector2(-22, -109.25002)
+scale = Vector2(0.1708985, 0.15722656)
+texture = ExtResource("22_jylqy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="LightHouse" unique_id=1173570769]
+position = Vector2(-32, -22)
+shape = SubResource("RectangleShape2D_xsfs5")
+
+[node name="Message" type="AcceptDialog" parent="LightHouse" unique_id=137149151]

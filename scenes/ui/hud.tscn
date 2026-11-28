@@ -1,0 +1,138 @@
+[gd_scene format=3 uid="uid://cktmya7pmu5rw"]
+
+[ext_resource type="Script" uid="uid://cfj4uiicnwyed" path="res://hud.gd" id="1_0mwgc"]
+[ext_resource type="Texture2D" uid="uid://b41a8ur3ss527" path="res://sprites/ui/Пиксельный золотой ключ.png" id="2_hqnrr"]
+[ext_resource type="Texture2D" uid="uid://dmtfp2c8eyust" path="res://sprites/ui/Пиксельная стопка золотых монет.png" id="3_8qguk"]
+[ext_resource type="Script" uid="uid://bbvgf4hsibbko" path="res://inventory_slot.gd" id="3_bo48s"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=649970300]
+script = ExtResource("1_0mwgc")
+item_icons = Dictionary[String, Texture2D]({
+"coins": ExtResource("3_8qguk"),
+"fountain_key": ExtResource("2_hqnrr")
+})
+
+[node name="Screen" type="Control" parent="." unique_id=322768549]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Inventory" type="HBoxContainer" parent="Screen" unique_id=497104961]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 31.0
+offset_top = -75.0
+offset_right = 275.0
+offset_bottom = -31.0
+grow_vertical = 0
+theme_override_constants/separation = 6
+
+[node name="Slot1" type="PanelContainer" parent="Screen/Inventory" unique_id=1807601783]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+script = ExtResource("3_bo48s")
+
+[node name="ItemIcon" type="TextureRect" parent="Screen/Inventory/Slot1" unique_id=1423516131]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Slot2" type="PanelContainer" parent="Screen/Inventory" unique_id=1373536152]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+script = ExtResource("3_bo48s")
+
+[node name="ItemIcon" type="TextureRect" parent="Screen/Inventory/Slot2" unique_id=174912613]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Slot3" type="PanelContainer" parent="Screen/Inventory" unique_id=122047997]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+script = ExtResource("3_bo48s")
+
+[node name="ItemIcon" type="TextureRect" parent="Screen/Inventory/Slot3" unique_id=594289581]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Slot4" type="PanelContainer" parent="Screen/Inventory" unique_id=1397441257]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+script = ExtResource("3_bo48s")
+
+[node name="ItemIcon" type="TextureRect" parent="Screen/Inventory/Slot4" unique_id=720522532]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Slot5" type="PanelContainer" parent="Screen/Inventory" unique_id=1644987623]
+custom_minimum_size = Vector2(44, 44)
+layout_mode = 2
+script = ExtResource("3_bo48s")
+
+[node name="ItemIcon" type="TextureRect" parent="Screen/Inventory/Slot5" unique_id=1435786465]
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="EraPanel" type="PanelContainer" parent="Screen" unique_id=526358479]
+layout_mode = 1
+offset_left = 26.0
+offset_top = 22.0
+offset_right = 126.0
+offset_bottom = 62.0
+
+[node name="MarginContainer" type="MarginContainer" parent="Screen/EraPanel" unique_id=367191543]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_right = 12
+
+[node name="Era" type="Label" parent="Screen/EraPanel/MarginContainer" unique_id=497557470]
+layout_mode = 2
+text = "НАСТОЯЩЕЕ (Т)"
+
+[node name="CountersPanel" type="PanelContainer" parent="Screen" unique_id=1338509635]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -214.0
+offset_top = 22.0
+offset_right = -28.0
+offset_bottom = 62.0
+grow_horizontal = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="Screen/CountersPanel" unique_id=753901968]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_right = 12
+
+[node name="Counters" type="HBoxContainer" parent="Screen/CountersPanel/MarginContainer" unique_id=141092311]
+layout_mode = 2
+
+[node name="Crystalls" type="Label" parent="Screen/CountersPanel/MarginContainer/Counters" unique_id=536629511]
+layout_mode = 2
+text = "Кристаллы 0"
+
+[node name="EraPanel" type="PanelContainer" parent="." unique_id=1118496272]
+offset_left = 26.0
+offset_top = 69.0
+offset_right = 174.0
+offset_bottom = 109.0
+
+[node name="MarginContainer" type="MarginContainer" parent="EraPanel" unique_id=40017075]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_right = 12
+
+[node name="Era" type="Label" parent="EraPanel/MarginContainer" unique_id=315189823]
+layout_mode = 2
+text = "Взаимодействовать (Е)"

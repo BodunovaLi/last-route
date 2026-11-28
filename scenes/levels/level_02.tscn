@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://nq8empvtslpu"]
+
+[node name="Node2D" type="Node2D" unique_id=150437856]
+
+[node name="Label" type="Label" parent="." unique_id=1110450306]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "УРОВЕНЬ 2"

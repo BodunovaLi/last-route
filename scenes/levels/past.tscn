@@ -1,0 +1,195 @@
+[gd_scene format=3 uid="uid://dtnx074rg78s8"]
+
+[ext_resource type="Script" uid="uid://dy754aj33ya1u" path="res://time_switch.gd" id="1_cg0l0"]
+[ext_resource type="PackedScene" uid="uid://doj67m4tgyxig" path="res://scenes/past_collisions.tscn" id="2_vkj66"]
+[ext_resource type="Texture2D" uid="uid://bniqsebc7j0bb" path="res://tiled/medieval_tiled_ready/objects/lever.png" id="3_kyxqv"]
+[ext_resource type="Texture2D" uid="uid://deg76yj2bvvwv" path="res://tiled/medieval_tiled_ready/objects/Пиксельный рычаг, наклонённый влево.png" id="4_qnru6"]
+[ext_resource type="Texture2D" uid="uid://dqmp3jj0qrn3t" path="res://tiled/medieval_tiled_ready/objects/grass_plot.png" id="5_xrmy5"]
+[ext_resource type="Texture2D" uid="uid://sfavhkwklnho" path="res://tiled/medieval_tiled_ready/objects/Пиксельное дерево с пышной кроной.png" id="6_h0xpo"]
+[ext_resource type="Script" uid="uid://bowvt2yan15mj" path="res://scripts/quests/crystalls/three_crystall.gd" id="7_kyxqv"]
+[ext_resource type="Texture2D" uid="uid://cf5fn6raxfu8p" path="res://tiled/medieval_tiled_ready/objects/Сияющий фиолетовый кристалл в пиксель-арте.png" id="7_vkj66"]
+[ext_resource type="Texture2D" uid="uid://bblwrn8vuwlhw" path="res://tiled/medieval_tiled_ready/objects/bench.png" id="7_vkk5c"]
+[ext_resource type="Texture2D" uid="uid://dqlejek1hykoe" path="res://tiled/medieval_tiled_ready/objects/stall_blue_b.png" id="8_4e0ty"]
+[ext_resource type="Texture2D" uid="uid://dmybd6csu1e4x" path="res://tiled/medieval_tiled_ready/objects/stall_blue_a.png" id="9_y5ln7"]
+[ext_resource type="Texture2D" uid="uid://30tc3hcfxj4f" path="res://sprites/map-present-background.png" id="10_yjuob"]
+[ext_resource type="PackedScene" uid="uid://dp3n4dn7um5qw" path="res://scenes/player/player.tscn" id="11_pl8vo"]
+[ext_resource type="Script" uid="uid://cpuhfgpyaw57n" path="res://scripts/quests/fountain/fountain.gd" id="12_ahyu2"]
+[ext_resource type="Texture2D" uid="uid://dmjcqqxgnoqe8" path="res://tiled/medieval_tiled_ready/objects/fountain_large.png" id="13_4n4cp"]
+[ext_resource type="Texture2D" uid="uid://b3uq4321uaw3s" path="res://tiled/medieval_tiled_ready/objects/Выключенный фонтан с ключом под водой.png" id="14_vsa7o"]
+[ext_resource type="Texture2D" uid="uid://banrwebuf1mqd" path="res://tiled/medieval_tiled_ready/objects/Пиксельный фонтан с тихой водой.png" id="15_f3lb1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y6ge4"]
+size = Vector2(83, 82)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hoo4u"]
+size = Vector2(233, 177)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7hcxj"]
+size = Vector2(235, 202)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_clmjp"]
+size = Vector2(35, 657)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_53qps"]
+size = Vector2(1024, 20)
+
+[node name="Past" type="Node2D" unique_id=1208322728]
+y_sort_enabled = true
+script = ExtResource("1_cg0l0")
+target_scene = "uid://ccq6lpwro8n22"
+
+[node name="PastCollisions" parent="." unique_id=2024823352 instance=ExtResource("2_vkj66")]
+z_index = 3
+
+[node name="Richag" type="Node2D" parent="." unique_id=280382603]
+position = Vector2(546, 336)
+
+[node name="Sprite2D" type="Sprite2D" parent="Richag" unique_id=1387310692]
+position = Vector2(3.983, -27.144)
+scale = Vector2(0.5254163, 0.52659327)
+texture = ExtResource("3_kyxqv")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Richag" unique_id=1484466683]
+position = Vector2(2.0000288, -26)
+scale = Vector2(0.04500449, 0.04519774)
+texture = ExtResource("4_qnru6")
+
+[node name="InteractArea" type="Area2D" parent="Richag" unique_id=1800254650]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Richag/InteractArea" unique_id=22956982]
+position = Vector2(6.5, -24)
+shape = SubResource("RectangleShape2D_y6ge4")
+
+[node name="Tree" type="Node2D" parent="." unique_id=1010391557]
+position = Vector2(747, 310)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tree" unique_id=1947853545]
+position = Vector2(0.111, -49.857574)
+scale = Vector2(1.1093507, 0.8837698)
+texture = ExtResource("5_xrmy5")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Tree" unique_id=965998402]
+position = Vector2(0.19252442, -73.130005)
+scale = Vector2(0.09033571, 0.07415453)
+texture = ExtResource("6_h0xpo")
+
+[node name="CrystalPickup" type="Area2D" parent="Tree" unique_id=185141247]
+position = Vector2(0, 19)
+script = ExtResource("7_kyxqv")
+
+[node name="Sprite2D" type="Sprite2D" parent="Tree/CrystalPickup" unique_id=1834719485]
+position = Vector2(-2.975, -111.3)
+scale = Vector2(0.053336114, 0.05533537)
+texture = ExtResource("7_vkj66")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tree/CrystalPickup" unique_id=1625252727]
+position = Vector2(1.5, -63.5)
+shape = SubResource("RectangleShape2D_hoo4u")
+
+[node name="lavocka" type="Node2D" parent="." unique_id=1982526651]
+position = Vector2(1, 347)
+
+[node name="Sprite2D" type="Sprite2D" parent="lavocka" unique_id=673879627]
+position = Vector2(107.5, 144)
+scale = Vector2(0.7077922, 0.7407409)
+texture = ExtResource("7_vkk5c")
+
+[node name="Tent4" type="Node2D" parent="." unique_id=366318640]
+position = Vector2(1, 215)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent4" unique_id=956073035]
+position = Vector2(69.127, -50.000004)
+scale = Vector2(0.6079355, 0.5977011)
+texture = ExtResource("8_4e0ty")
+
+[node name="Tent3" type="Node2D" parent="." unique_id=18518970]
+position = Vector2(1, 347)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent3" unique_id=2047745232]
+position = Vector2(226.5, -49.56699)
+scale = Vector2(0.7350001, 0.6141724)
+texture = ExtResource("8_4e0ty")
+
+[node name="Tent2" type="Node2D" parent="." unique_id=1797223724]
+position = Vector2(1, 347)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent2" unique_id=1946458450]
+position = Vector2(71.5, -46.5)
+scale = Vector2(0.6047619, 0.5359115)
+texture = ExtResource("9_y5ln7")
+
+[node name="Tent1" type="Node2D" parent="." unique_id=1887807373]
+position = Vector2(1, 214)
+
+[node name="Sprite2D" type="Sprite2D" parent="Tent1" unique_id=271742088]
+position = Vector2(200.5, -51.5)
+scale = Vector2(0.55714285, 0.56906074)
+texture = ExtResource("9_y5ln7")
+
+[node name="MapPresentBackground" type="Sprite2D" parent="." unique_id=464923454]
+z_index = -1
+scale = Vector2(0.625, 0.625)
+texture = ExtResource("10_yjuob")
+centered = false
+
+[node name="Player" parent="." unique_id=1560257212 instance=ExtResource("11_pl8vo")]
+position = Vector2(428, 430)
+
+[node name="Fountain" type="Node2D" parent="." unique_id=1582752166 node_paths=PackedStringArray("richag", "player")]
+position = Vector2(417, 372)
+script = ExtResource("12_ahyu2")
+richag = NodePath("../Richag")
+player = NodePath("../Player")
+
+[node name="Fontan" type="Node2D" parent="Fountain" unique_id=267435778]
+scale = Vector2(1.0000001, 1.0000001)
+
+[node name="Sprite2D" type="Sprite2D" parent="Fountain/Fontan" unique_id=160603133]
+position = Vector2(8.999995, -91)
+scale = Vector2(0.7881772, 0.9014082)
+texture = ExtResource("13_4n4cp")
+
+[node name="FontanwithKey" type="Node2D" parent="Fountain" unique_id=1223955226]
+visible = false
+position = Vector2(2, 2)
+scale = Vector2(1.0000001, 1.0000001)
+
+[node name="Sprite2D" type="Sprite2D" parent="Fountain/FontanwithKey" unique_id=1230180778]
+position = Vector2(6.1999874, -91.093)
+scale = Vector2(0.13191834, 0.1478302)
+texture = ExtResource("14_vsa7o")
+
+[node name="FontanWithoutKey" type="Node2D" parent="Fountain" unique_id=1552242039]
+visible = false
+position = Vector2(-2, 1)
+scale = Vector2(1.0000001, 1.0000001)
+
+[node name="Sprite2D" type="Sprite2D" parent="Fountain/FontanWithoutKey" unique_id=781722303]
+position = Vector2(9.500014, -91.477)
+scale = Vector2(0.12979591, 0.14723209)
+texture = ExtResource("15_f3lb1")
+
+[node name="InteractArea" type="Area2D" parent="Fountain" unique_id=927000521]
+position = Vector2(5, -52)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fountain/InteractArea" unique_id=1401163472]
+position = Vector2(3.5, -1)
+shape = SubResource("RectangleShape2D_7hcxj")
+
+[node name="WorldBounds" type="StaticBody2D" parent="." unique_id=647831556]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="WorldBounds" unique_id=116014202]
+position = Vector2(-17, 320)
+shape = SubResource("RectangleShape2D_clmjp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds" unique_id=1086662973]
+position = Vector2(979, 328)
+shape = SubResource("RectangleShape2D_clmjp")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="WorldBounds" unique_id=1321179038]
+position = Vector2(484, 653)
+shape = SubResource("RectangleShape2D_53qps")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="WorldBounds" unique_id=377236092]
+position = Vector2(479, -7)
+shape = SubResource("RectangleShape2D_53qps")
